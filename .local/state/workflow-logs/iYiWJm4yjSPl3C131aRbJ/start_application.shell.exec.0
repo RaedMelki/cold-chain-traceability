@@ -1,0 +1,105 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K6:55:16 PM [express] serving on port 5000
+Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:55:28 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+6:55:31 PM [express] GET /api/batches 200 in 19ms :: [{"batch":{"id":"BCH-TEST-001","productionDate":"2024-10-14T00:00:00.000Z","expirationDate":"2024-11-14T00:00:00.000Z","status":"Non-Compliant","createdAt":"2026-04-18T18:44:57.757Z","blockHash":"a1d55d4595deff49c860eac24e2d5fab3fac817e07f83a8d9413967a33eef65f","previousHash":"0","blockIndex":0},"temperatureLogs":[{"id":"0aa364e5-8a67-4129-b535-a071b09975f7","batchId":"BCH-TEST-001","temperature":3.5,"recordedAt":"2026-04-18T18:44:57.756Z","compliant":true,"blockHash":"bd6ba656f612ca8f9e3b0b6fd3f73a7712c6ff6fa9bf35404c35ddfdf0be605e","previousHash":"a1d55d4595deff49c860eac24e2d5fab3fac817e07f83a8d9413967a33eef65f","blockIndex":1},{"id":"75a5e9dc-157e-42d2-8538-64ad658077ca","batchId":"BCH-TEST-001","temperature":4.2,"recordedAt":"2026-04-18T18:44:57.863Z","compliant":true,"blockHash":"079d6d6bef8fcd80b3f68e0cc79bd9b25b86dbfb604d3aaed81039715e7a059e","previousHash":"bd6ba656f612ca8f9e3b0b6fd3f73a7712c6ff6fa9bf35404c35ddfdf0be605e","blockIndex":2},{"id":"0d4814ea-2d38-46d7-b1ee-e20252bc2a33","batchId":"BCH-TEST-001","temperature":7.8,"recordedAt":"2026-04-18T18:44:57.911Z","compliant":false,"blockHash":"4fa3aaeebb87d28cd8400eecb9026267e96144cecd984c7d3e80709682111a07","previousHash":"079d6d6bef8fcd80b3f68e0cc79bd9b25b86dbfb604d3aaed81039715e7a059e","blockIndex":3},{"id":"ba835bf6-0ebb-4750-a39b-f3c566298c19","batchId":"BCH-TEST-001","temperature":2.1,"recordedAt":"2026-04-18T18:44:57.959Z","compliant":true,"blockHash":"3a8d3cb25ad359fa7ff2f12c8cd694411752f04f86f2f964db55b6d936f42710","previousHash":"4fa3aaeebb87d28cd8400eecb9026267e96144cecd984c7d3e80709682111a07","blockIndex":4}]}]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:56:27 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/sections/NavigationSidebarSection.tsx[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:56:40 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/TrackBatch.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:56:46 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/sections/BatchTrackingDashboardSection.tsx[22m
